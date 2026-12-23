@@ -1,0 +1,47 @@
+package-as: BAFO
+enable-nolib-creation: no
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+ignore:
+  - .github
+  - .gitignore
+  - RELEASING.md
+  - BAFO-RELEASE-1.0.38-SHA256.json
+  - CHANGELOG-1.0.30.txt
+  - CHANGELOG-1.0.31.txt
+  - CHANGELOG-1.0.38.txt
+  - CHANGELOG-1.3.0.txt
+  - CHANGELOG-1.7.0.txt
+  - CHANGELOG-10.0.0.txt
+  - CHANGELOG-11.0.0.txt
+  - CHANGELOG-2.4.0.txt
+  - CHANGELOG-3.0.0.txt
+  - CHANGELOG-3.5.0.txt
+  - CHANGELOG-4.0.0.txt
+  - CHANGELOG-5.0.0.txt
+  - CHANGELOG-6.0.0.txt
+  - CHANGELOG-7.0.0.txt
+  - CHANGELOG-8.0.0.txt
+  - CHANGELOG-9.0.0.txt
+  - CLIENT-SOURCE-REVIEW.json
+  - CURSEFORGE-DESCRIPTION.md
+  - DOCUMENTATION-VALIDATION.txt
+  - DRUID-DROPDOWNS-UPDATE.txt
+  - GUIDE-10.0.0.md
+  - GUIDE-11.0.0.md
+  - GUIDE-8.0.0.md
+  - GUIDE-9.0.0.md
+  - INTEGRATION-REPORT.md
+  - MAGE-PARTY-DROPDOWNS-UPDATE.txt
+  - Migrate-BAFO-Settings.ps1
+  - PERMISSIONS-REVIEW.md
+  - PRIEST-DROPDOWNS-UPDATE.txt
+  - PVP-UPDATE-HASHES.json
+  - PVP-UPDATE-INSTALL.txt
+  - PVP-UPDATE-TESTS.txt
+  - SALVATION-UPDATE.txt
+  - SELF-DROPDOWNS-UPDATE.txt
+  - SOURCE-HASHES.json
+  - VALIDATION-1.0.38.txt
+  - VALIDATION.txt

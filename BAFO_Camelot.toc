@@ -3,6 +3,7 @@
 ## Notes: New buff, who dis? + Thanks for the Buff + WellMet; Camelot integration.
 ## Author: Original authors: tek / Tek Hudson, Gogo1951 and contributors; NewBuffWhoDis project: DairyManilow (see notices)
 ## Version: 11.5.0-rc4
+## X-Curse-Project-ID: 1751227
 ## X-Flavor: Camelot
 ## X-WellMet-Version: 1.2.2
 ## X-TFTB-Version: 2026.10.08.A

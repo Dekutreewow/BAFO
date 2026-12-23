@@ -1,0 +1,74 @@
+name: Package BAFO
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check BAFO metadata
+        run: |
+          cmp BAFO.toc BAFO_Camelot.toc
+          grep -Fx '## X-Curse-Project-ID: 1751227' BAFO.toc
+          grep -Fx '## Interface: 16001' BAFO.toc
+          version=$(sed -n 's/^## Version: //p' BAFO.toc)
+          test -n "$version"
+          grep -Fx "## $version" CHANGELOG.md
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-beta\.[0-9]+)?$ ]]
+            [[ "$GITHUB_REF_NAME" == "v$version" ]]
+          fi
+      - name: Build without uploading
+        uses: BigWigsMods/packager@e50a250f8705041e40f2fa1ddcb280a686d65aa0 # v2.6.1
+        with:
+          args: -d -g forever -n "{package-name}-{project-version}"
+      - name: Verify archive layout and contents
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          archive, = Path('.release').glob('*.zip')
+          with ZipFile(archive) as z:
+              assert z.testzip() is None
+              files = {p for p in z.namelist() if not p.endswith('/')}
+              assert all(p.startswith('BAFO/') and '..' not in p.split('/') for p in files)
+              assert not any(p.startswith('BAFO/.') or p.endswith(('.ps1', '.json', 'RELEASING.md')) for p in files)
+              for p in ['BAFO.toc', 'BAFO_Camelot.toc', 'LICENSE.txt', 'THIRD-PARTY-NOTICES.txt', 'Bindings.xml']:
+                  assert 'BAFO/' + p in files, p
+              for line in z.read('BAFO/BAFO.toc').decode('utf-8-sig').splitlines():
+                  if line.strip() and not line.startswith('#'):
+                      assert 'BAFO/' + line.strip().replace(chr(92), '/') in files, line
+              print(archive, len(files), 'files')
+          PY
+      - name: Check that the upload secret is configured
+        env:
+          HAS_TOKEN: ${{ secrets.CURSEFORGE_API_TOKEN != '' }}
+        run: test "$HAS_TOKEN" = true
+
+  publish:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: preview
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: BigWigsMods/packager@e50a250f8705041e40f2fa1ddcb280a686d65aa0 # v2.6.1
+        with:
+          args: -g forever -n "{package-name}-{project-version}"
+        env:
+          CF_API_KEY: ${{ secrets.CURSEFORGE_API_TOKEN }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
