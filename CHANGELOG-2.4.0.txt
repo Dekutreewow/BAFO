@@ -1,0 +1,78 @@
+Buff Around and Find Out 2.4.0 • WoW Forever 16001
+
+The original assignment pages remain directly below Overview. The new tools
+share their settings and never cast without a player action.
+
+Assignment grid
+  /bafo grid or /bafo grid others. Available to Priests, Druids, Mages
+  and Paladins. Shamans use /bafo self. The grid edits by recipient class.
+  Click a spell to toggle it. Paladins can right-click to move a blessing to
+  first priority. Numbers are ranks. Remove a choice before adding a seventh.
+  Red marks unlearned spells. A cross marks an unavailable assignment.
+  Select all chooses learned spells and skips Oath of Light. For mutually
+  exclusive Mage buffs it selects the first learned option in class order.
+  Copy replaces the displayed assignments with compatible choices from the
+  other section. It leaves radius, PvP safeguards and enabled states alone.
+  PvE and PvP are manual snapshots of both grids per profile and caster class.
+  Saving again replaces that slot. Set up automatic profiles under Situations.
+
+Dashboard
+  Overview shows your portrait, level, primary or secondary slot, profile,
+  self spell icons, warnings and group coverage. The coverage fraction counts
+  confirmed fully covered players among those checked. Unavailable group
+  members can lower the fraction. Enable Buff history to see recent buffs.
+  /bafo history filters recorded entries by player or spell.
+
+Reminder and monitor
+  /bafo visual opens Display styles. Spell strips separate Self and Group,
+  with an icon for each assigned spell observed in the checks. A missing
+  spell shows ! and a count. Active or expiring spells show the shortest
+  readable timer. To include active spells, disable Only when actionable.
+  Expiry audio needs a previously observed timer followed by a missing buff.
+  Priority controls refreshes and their warning threshold.
+  Use /bafo move to position panels. Run it again to finish.
+  Enable Group buffs in Live displays before enabling Monitor grid. The
+  matrix shows coverage by player, with spell columns in class order.
+  Select Compact raid grid for dense groups. Hover rows for details.
+  Disable Needs attention only to include fully covered players.
+  The separate display panels pause during combat and restricted aura access.
+  The five themes are Classic, Black, Midnight, Class and Minimal. Try the
+  accent, opacity and border controls. Existing window scale and text size
+  remain in the footer. Some Blizzard menus keep their own appearance.
+
+Buff strategy
+  All new selection rules are optional. Mana checks use current mana before
+  casting, not projected mana after a cast. Set the threshold to 0 to disable.
+  Recent buffers retain first priority. The optional order uses S for self,
+  P for party or raid, O for others and F for favorites. Role preference
+  uses Blizzard-assigned tank and healer roles when supplied.
+  Protect other casters avoids refreshing buffs attributed to another source.
+  Stronger spell errors suppress retries for five minutes. Greater reagent
+  checks rely on the client's cast count.
+  Prefer group spells uses the recognized group forms of Mark, Intellect,
+  Fortitude, Divine Spirit and Shadow Protection for at least three missing
+  assignments in the same subgroup. It requires readable subgroup data,
+  a learned and usable spell, a positive cast count and a suitable target.
+  Group spells may affect additional subgroup members and consume reagents.
+  The normal single spell remains the fallback.
+
+Recovery and convenience
+  /bafo undo tracks the last settings edit while options are open. Rapid
+  changes can form one edit. Switching profiles clears undo. It cannot recall
+  messages, casts, cleared history, statistics, keybindings or external edits.
+  The first login after an upgrade captures the previous saved settings in
+  BAFOBackup before migration. WoW writes the backup at logout or reload.
+  /bafo recovery restores a matching profile as a separate copy and provides
+  a local diagnostic report. Click Generate report and press Ctrl+C.
+  /bafo setup opens the wizard. What's new can suppress future notices.
+  Minimap size is in Recovery & reports. A LibDataBroker launcher registers
+  when a compatible host supplies the library.
+  German, French and Spanish labels have been extended. Explanations,
+  diagnostic text and some controls remain English.
+
+Live validation
+  Check both talent slots and assignment pages. Test a copy then undo it.
+  Try a small group before enabling reagent-consuming spells. Confirm spell
+  counts, raid subgroup data and resource checks on your character. Check
+  masks, fonts, monitor scaling, tooltip hooks and broker behavior in game.
+  Offline tests do not reproduce client restrictions or render WoW frames.

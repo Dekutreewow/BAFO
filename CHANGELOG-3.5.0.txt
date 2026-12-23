@@ -1,0 +1,63 @@
+BAFO 3.5.0 for World of Warcraft Forever
+Combined release for players upgrading from 3.0.0
+
+Stability (3.0.1)
+- Count each player once per category, even when one spell is missing and
+  another is expiring. Suppress repeated unchanged reminder summaries.
+- Reuse readable aura lookups within a frame. Discard results on aura changes
+  and check again on each buff keypress. Clear failed casts after zoning or
+  returning to life. Prune departed players and validate imported settings.
+- /bafo health includes scan frequency, average scan time when supported,
+  reused evaluations and the client's cached memory figure.
+
+Smart Buff Assistant (3.1)
+- /bafo assistant controls Next Buff and the three-cast forecast. It starts
+  with your current Next Buff preference. Casting requires your keypress.
+  The forecast is a snapshot. Later candidates can change with coverage,
+  group spells, cooldowns, movement, rank selection and fresh requests.
+- Mana cost estimates cover eligible spells with readable costs. The group
+  percentage here counts covered assignment rows. The monitor header also
+  uses rows, before filtering. Unassigned rows do not count toward coverage.
+- Newly seen or revived group members get priority for 45 seconds when
+  readable. Disable this in Assistant to keep your previous order.
+- Per-spell thresholds follow Priority by default. Optional mana conservation
+  delays early renewals below 30 percent. Optional longer retries wait 15
+  seconds after repeated range or line-of-sight failures.
+
+Paladins (3.2)
+- /bafo optimize previews temporary suggestions before applying them. Check
+  roles, existing coverage and optional BAFO role announcements. Explicit
+  grid choices, player overrides and active requests take precedence.
+  Greater Blessings are suggestions only. Check individual casters in
+  monitor tooltips or /bafo coordination. Group changes can invalidate a
+  preview. Clear temporary choices under Group coordination.
+
+Monitor (3.3)
+- /bafo layout offers filters, size, opacity and a fictional party or raid.
+  Automatic mode uses a party list and raid grid. Click subgroup headers
+  to fold groups. Turn off click-through for interaction. A specific filter
+  overrides Needs attention only. Use /bafo displays for other controls.
+
+Settings (3.4)
+- Profiles opens /bafo compare. Manage profiles opens the full manager.
+  Comparison covers display and strategy fields and group assignments.
+  Automatic profile changes follow existing Situations rules.
+- Basic mode is optional. Search still includes hidden pages. Matched suite
+  controls highlight when their page loads. Shift-right-click a suite toggle
+  or dropdown to restore its default. /bafo undo and /bafo redo keep up to
+  ten tracked edits for the current profile. Changing profiles clears them.
+
+Statistics (3.5)
+- /bafo stats keeps collection optional. Daily and Monday-based weekly totals
+  roll over at midnight UTC. Session, character and lifetime remain available.
+  Estimated mana counts successful helper casts on others. A question mark
+  indicates unavailable costs. Average coverage samples fully covered players
+  during group reminder scans at most once every 30 seconds.
+- Session history remains capped at 50 entries. No new network messages.
+
+Live checks
+- Verify the key, active spec and saved assignments after login. Preview a
+  40-player grid before enabling it in a raid. Test combat entry and exit,
+  death, resurrection and changing zones in game. Restricted data may hide
+  predictions. /bafo safe pauses optional displays. See /bafo recovery for
+  the previous profile backup.

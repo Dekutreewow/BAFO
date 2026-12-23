@@ -1,0 +1,18 @@
+BAFO 1.0.38 - December 16, 2026
+UI
+- Retains faction parchment, icons and black-skin setting; groups navigation into Buff Helper and Thanks & Alerts.
+- Overview has direct links, class availability and caster diagnostics; footer displays the actual version and a center-window button.
+- Scale is clamped to 75-200% and shows the effective fitted scale when screen space is limited.
+- Clearer class-table row alignment, alternating rows, class accents, and contrast-safe status text.
+Performance / stability
+- Build WellMet settings only when first visited; refresh visible pages, not hidden menus.
+- Pause reminder polling during combat; restart exactly one timer afterward. Omit unnecessary candidate rows for reminder-only scans.
+- Avoid constructing temporary spell-name lists in repeated aura probes; throttle TFTB cooldown cleanup.
+- Gate expensive post-click debug probes and timers on debug mode; preserve secure-button disarming.
+- Repair invalid saved-variable types without replacing valid choices; safely handle unreadable range, distance and aura values.
+- Keep caster cache through incomplete/secret scans; prune after a complete readable scan and rescan on leaving combat.
+- Restore both textures and fonts of pooled AceGUI buttons when released.
+- Resolve displayed BAFO version from manifest rather than hardcoded old versions.
+Compatibility
+- Same BAFO folder, Camelot 16001 manifests, saved variables, key bindings, slash commands, artwork and bundled libraries.
+- Offline Lua and mock checks only. Live WoW Forever verification remains necessary.

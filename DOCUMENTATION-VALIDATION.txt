@@ -1,0 +1,9 @@
+Checked against supplied ZIP. All original Lua, XML, TOC and TGA files are byte-identical. Documentation/license changes only. No WoW execution performed.
+Changed existing files:
+BAFO/ATTRIBUTION-NewBuffWhoDis.txt
+BAFO/CURSEFORGE-DESCRIPTION.md
+BAFO/INTEGRATION-REPORT.md
+BAFO/PERMISSIONS-REVIEW.md
+BAFO/README.md
+BAFO/THIRD-PARTY-NOTICES.txt
+BAFO/Licenses/NewBuffWhoDis-status.txt

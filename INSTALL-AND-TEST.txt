@@ -1,0 +1,35 @@
+BAFO 11.5.0-rc4 | WoW Forever | Candidate for 12.0.0
+
+RC4 TEST
+Open /bafo self on each class. Check existing caster selections.
+On Rogue choose Instant Poison I for both hands with two or more in bags.
+Reload and check both ranks, bag counts and reminder positions.
+Outside combat press the BAFO buff key once. Verify main hand only.
+Wait for completion. Press again and verify off hand. A third press should use nothing.
+Test an out-of-stock rank, interruption, combat and the original Paladin key.
+Check a wrong rank, an empty slot, None, and Any enhancement.
+Switch loadouts and confirm the original selections return when switching back.
+
+INSTALL OR UPGRADE
+Exit the game and back up the existing BAFO folder and Forever WTF folder.
+Extract BAFO into _forever_\Interface\AddOns. BAFO.toc belongs directly
+inside AddOns\BAFO. Avoid a second nested BAFO directory. No migration
+script is needed from 11.0.0. Keep saved settings. Enable BAFO and log in.
+Open /bafo news and /bafo check. For rollback, exit the game and restore
+the matching addon and settings backups.
+
+LIVE ACCEPTANCE CHECKS FOR 12.0.0
+Record client build, class, other addons and result for each check.
+[ ] Clean profile. Finish setup, review HUD and reload. Confirm the set persists.
+[ ] Upgrade from 11.0.0. Verify assignments, profiles, bindings and placement.
+[ ] Tracker off stays off across reload, profile, automatic and session changes.
+[ ] Rogue. Test both hands, wrong poison, expiry, low charges and rapid swaps.
+    Verify legacy percentage alerts at 60 seconds. Test snooze and resume.
+[ ] Group caster. Test Self, Party / Raid and Others, keybind and out-of-range.
+[ ] Complete a dungeon or raid. Check joins, leaves, combat, death, resurrection,
+    zoning, protected-action errors and duplicate reminders or social replies.
+[ ] Check Practice, keyboard focus, Fit, large text, 1080p, 1440p and 4K.
+    Repeat with the usual UI addons enabled. Check tooltips and reload.
+[ ] Review /bafo health and /bafo performance after extended play.
+Hold stable release for settings loss, Lua errors, blocked actions,
+unintended messages or incorrect actionable warnings. Retest after fixes.

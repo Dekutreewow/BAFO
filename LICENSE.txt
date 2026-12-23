@@ -1,0 +1,23 @@
+BAFO — component license information
+
+This bundle contains components with their own license notices. Retain and
+follow the applicable notices when copying, modifying or redistributing them.
+
+NewBuffWhoDis: MIT, copyright (c) 2026 DairyManilow.
+See Licenses/NewBuffWhoDis-MIT.txt.
+WellMet: MIT, copyright (c) 2026 Tek Hudson.
+See Licenses/WellMet-MIT.txt.
+Thanks for the Buff: MIT, copyright (c) 2024-present Gogo1951.
+See Licenses/TFTB-MIT.txt.
+Ace3 and CallbackHandler: see Licenses/Ace3.txt.
+LibStub: public-domain declaration retained with the bundled library.
+BAFO integration additions: retain the MIT terms and contributor attribution
+specified in THIRD-PARTY-NOTICES.txt; third-party ownership is unchanged.
+
+BAFO product icon: copyright retained by its creator, the BAFO project owner.
+Included with the owner's authorization. No separate artwork reuse license
+is granted by this notice. Code licenses do not apply to unrelated artwork.
+Other retained third-party assets and credits: see THIRD-PARTY-NOTICES.txt
+and the original module notices. No upstream endorsement is claimed.
+
+This summary does not replace or override the full component license texts.

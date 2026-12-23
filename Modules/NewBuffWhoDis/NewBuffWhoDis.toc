@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: New buff, who dis?
+## Notes: Shows verified buff casters on hover and caches names while auras remain active (Forever 1.60.x)
+## Version: 1.0.0
+NewBuffWhoDis.lua
+## IconTexture: Interface\AddOns\NewBuffWhoDis\icon

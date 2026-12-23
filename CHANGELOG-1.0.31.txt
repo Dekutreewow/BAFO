@@ -1,0 +1,6 @@
+BAFO 1.0.31
+
+- Reduce periodic reminder work while preserving cast priority.
+- Guard restricted aura payloads in thank-you handling and Buff Back.
+- Expire Buff Back records on activity and clear them on disable.
+- Confirm player aura context before adding tooltip caster attribution.

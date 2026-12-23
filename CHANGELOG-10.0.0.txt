@@ -1,0 +1,14 @@
+BAFO 10.0.0 | World of Warcraft Forever
+
+9.0.1  Reopen Quick setup, guard active edits, settle weapon swaps and respect individual alert thresholds.
+9.1    Save hand and weapon preferences and flag mismatched temporary enchant IDs.
+9.2    Customize the personal HUD for solo, party and raid play. Add smooth bars and hide-ready controls.
+9.3    Save, duplicate, rename, preview, route and share named personal loadouts.
+9.4    Plan supply usage and view merchant pricing. Optional merchant and minimap shortcuts.
+9.5    Plan pre-pull buffs by player and subgroup with provider overlap and resource estimates.
+9.6    Preview coordinated themes and custom status colors.
+9.7    Review session, day and weekly local activity and estimated consumable costs.
+9.8    Stop empty tracker polling. Recover malformed loadouts and expose API availability in reports.
+10.0   Combined release. Reload the UI and open /bafo home. See GUIDE-10.0.0.md for setup and limits.
+
+Purchases, enhancements and casting remain manual. No change to SavedVariables declarations.

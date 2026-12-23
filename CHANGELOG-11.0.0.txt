@@ -1,0 +1,15 @@
+BAFO 11.0.0 | World of Warcraft Forever
+
+10.0.1   Align supply and loadout routing. Respect weapon expiry thresholds and tracking activation.
+10.1     Buff Command Center with character shortcuts, adjustable card widths and direct loadout access.
+10.2     Bag selection, verified enchant links, charge and restocking estimates.
+10.3     HUD styles, independent panel size, locks, grid placement and visible status marks.
+10.4     Loadout selector, comparison, temporary overrides, deletion, recovery and transfer validation.
+10.5     Priority warnings, personal cooldowns, situational quiet controls and recent alerts.
+10.6     Class-aware spell suggestions, setup guidance and supply filtering.
+10.7     Optional class replies, duplicate guard, favorites, provider portraits and temporary pause.
+10.8     Five-step wizard with timer samples and separate named configurations.
+10.9     Regression checks for the 10.0 upgrade, combat, groups, layout and session behavior.
+11.0     Combined build. Use /reload then /bafo home. Existing saved variable declarations are unchanged.
+
+Automated checks use simulated game APIs. Visual and compatibility testing in the Forever client remains pending.

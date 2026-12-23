@@ -1,0 +1,35 @@
+BAFO 3.0.0 for World of Warcraft Forever
+
+Open /bafo. Overview, Self, Party / Raid and Others stay at the top for
+supported classes. Right-click another page to pin or unpin it. Search
+includes closed groups. Casting still requires your assigned key.
+
+- /bafo templates opens Solo, Dungeon, Raid, PvP, Leveling and Social.
+  Built-ins change targeting and strategy immediately and keep spell choices.
+  Save current before experimenting. Duplicate or rename a custom template,
+  or export it for another player of the same class. Imports create a new
+  template. Apply selected changes the active spec and group assignments.
+- /bafo designer previews the spell strips. Turn on Show reminders and
+  Spell strips. Drag icons to reorder them, select a spell for border colors,
+  and choose clock style, cooldown sweeps, row wrapping and text size.
+  /bafo move toggles placement. Drag a strip corner horizontally to resize.
+  Centers snap within nine UI units. Click-through disables row interaction.
+- /bafo displays enables the monitor. Use Display styles for compact grid
+  mode and sort by Subgroup to see raid headers. Hover for readable casters.
+  Left-click to prefer a recipient. Right-click to assign one spell or
+  exclude them. Party overrides are temporary and do not change class rules.
+  A request for no buffs wins. The buff key checks eligibility again.
+- /bafo coordination shows coverage of learned group spells, regardless of
+  class assignments. Counts are observations, not recommended cast totals.
+  Paladin suggestions consider roles, class, present buffs and shared roles.
+  Optional role sharing starts off. Only Share my role sends a spell key
+  to the party or raid. Received choices expire after five minutes and never
+  change assignments. Offline, restricted or unreported data can be incomplete.
+- /bafo notices controls local chat, screen, sound, delay and combat
+  suppression per event. New channels start off. Mana uses the strategy
+  reserve. Existing sounds and request chat lines have separate settings.
+- /bafo health shows recent captured errors from guarded modules. The
+  copyable session report stays local. /bafo safe toggles safe mode for
+  your character without resetting assignments. /bafo recovery opens
+  upgrade recovery and /bafo undo reverses a tracked settings change.
+

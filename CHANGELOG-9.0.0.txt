@@ -1,0 +1,9 @@
+BAFO 9.0.0 for World of Warcraft Forever
+
+8.0.1 fixes empty effect settings, stale selections and misleading weapon warnings.
+8.1 adds a searchable bag picker, drag and drop, item links, shopping quantities and a PvP list.
+8.2 adds Dashboard 4.0 with class recommendations, eligible weapon shortcuts and direct editing.
+8.3 adds the Visual Effect Editor with preview, favorites, ordering and per-effect style tools.
+8.4 groups settings by task and adds Fit, graphical toggles and vertical page scrolling.
+8.5 groups simultaneous tracker alerts and explains warning reasons. Short combat effects skip maintenance warnings.
+9.0 combines these changes. Existing profiles and tracked effects remain in place. Use /reload, then /bafo home.

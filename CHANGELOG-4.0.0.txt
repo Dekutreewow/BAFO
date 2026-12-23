@@ -1,0 +1,62 @@
+BAFO 4.0.0 for World of Warcraft Forever
+Combined update from 3.5.0
+
+Dashboard and coverage
+- /bafo opens the new Overview on supported classes. The four assignment
+  buttons stay prominent for group casters. /bafo classic opens the previous
+  dashboard. /bafo personal changes the lower panel, theme and scan cadence.
+- Group coverage counts fully covered teammates with assignments. It omits
+  Self, strangers, unassigned and opted-out players. Unavailable teammates
+  are counted as unresolved. Missing, expiring and blocked totals describe
+  individual assignments. Filters do not change the headline coverage.
+- The forecast considers later subgroup upgrades and reagent counts. Queue
+  cost and projected savings use current readable costs, without predicting
+  future changes in range, power, rank or cooldown. Casting still requires
+  your keypress. Equal-sized groups of missing recipients can trigger fresh
+  alerts when the affected players change. Alert delays still apply.
+- Roster events are combined. Temporary assignments remain keyed to the
+  player across zone transitions within a group. Leaving the group, changing
+  profile or reloading the interface clears temporary assignments.
+
+Floating assistant
+- /bafo hud enables the optional combined panel. Your previous displays
+  remain available. Choose layouts separately for solo, party and raid.
+- Minimal shows icons, Compact adds Next Buff, Standard adds coverage and
+  cost, Expanded includes the scrollable forecast and blocked entries, and
+  Raid lists up to 40 members. The grid shows each person's most urgent
+  status. Hover icons for spell details. Shift-drag to move, right-click
+  for settings or use /bafo move for alignment guides.
+- /bafo readiness shows a local checklist, projected mana savings, observed
+  recurring gaps and outstanding assignments. Enable optional local reagent
+  warnings in /bafo personal. Hover the individual monitor for skip reasons.
+
+Group coordination
+- /bafo duties is opt-in and separate from BAFO 3 role sharing. Only Offer
+  and Share send duty messages. These go to your group and include player
+  IDs, subgroup and spell. No automatic acknowledgement is sent.
+- Choose recipients by cycling the buttons. A leader can offer a primary
+  and backup the same spell. Each accepts or rejects locally. Acceptance
+  prioritizes eligible casts for that subgroup for 15 minutes. It leaves
+  spell choices, eligibility rules and manual overrides intact. Backups
+  activate when a primary is reported disconnected while still on the roster.
+  Reassign if they leave. Share your own selected duty to show it to peers.
+- Shared roles can reveal overlaps. Members without BAFO still contribute
+  readable aura information. Their intentions cannot be inferred reliably.
+
+Settings, help and recovery
+- /bafo archive saves up to five local profile snapshots. Restore creates
+  an inactive copy for comparison. The layout code shares display preferences
+  only. Applying one replaces the included layout settings. Use Undo to revert.
+- /bafo guide searches practice lessons. /bafo setup offers class suggestions.
+  /bafo layout simulates a party or raid using fictional players and multiple
+  coverage scenarios. /bafo reminders previews each reminder state.
+- Gold, Black, Classic, Class, Midnight and Minimal themes are available.
+  Designer sliders accept wheel adjustments and right-click reset.
+  Lightweight mode slows periodic updates and retains immediate key checks.
+- /bafo safe pauses optional features. /bafo health opens the local report.
+
+Live validation
+- Check your active profile, bindings and personal choices on login.
+  Verify display sizes, dragging and scaling in game. Check zoning, combat
+  transitions, range restrictions and opt-in duty exchange with a second
+  player before relying on the new coordination features in a raid.

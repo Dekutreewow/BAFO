@@ -1,0 +1,95 @@
+## Title: Thanks for the Buff (TFTB)
+## Notes: Automatically thank players who buff you with a whisper or emote, and announce the buffs you cast, like Power Infusion, Innervate, and Soulstone. Get alerts for feasts, portals, summons, soulwells, and class cooldowns too. Manners, automated.
+## Author: Gogo1951
+
+## Category-enUS: Buffs & Debuffs
+## Category-deDE: Buffs & Debuffs
+## Category-esES: Beneficios y Perjuicios
+## Category-esMX: Beneficios y Perjuicios
+## Category-frFR: Améliorations et Affaiblissements
+## Category-itIT: Benefici e penalità
+## Category-koKR: 버프 및 디버프
+## Category-ptBR: Bônus e Penalidades
+## Category-ruRU: Баффы и дебаффы
+## Category-zhCN: 增益和减益
+## Category-zhTW: 增益與減益
+
+## IconTexture: Interface/AddOns/TFTB/Includes/Images/Thanks-for-the-Buff.tga
+## X-License: MIT
+
+## Interface: 16001
+## X-Flavor: Camelot
+## Version: 2026.10.08.A
+## X-Curse-Project-ID: 1140285
+## X-Wago-ID: 5NR8PeK3
+
+## SavedVariables: TFTBDB
+
+# Includes
+Includes/Libraries/LibStub/LibStub.lua
+Includes/Libraries/CallbackHandler-1.0/CallbackHandler-1.0.lua
+Includes/Libraries/AceLocale-3.0/AceLocale-3.0.lua
+Includes/Libraries/AceDB-3.0/AceDB-3.0.lua
+Includes/Libraries/AceGUI-3.0/AceGUI-3.0.xml
+Includes/Libraries/AceConfig-3.0/AceConfigRegistry-3.0/AceConfigRegistry-3.0.lua
+Includes/Libraries/AceConfig-3.0/AceConfigCmd-3.0/AceConfigCmd-3.0.lua
+Includes/Libraries/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
+Includes/Libraries/AceConfig-3.0/AceConfig-3.0.lua
+Includes/Libraries/AceDBOptions-3.0/AceDBOptions-3.0.lua
+
+# Localization
+Locales/enUS.lua
+Locales/deDE.lua
+Locales/esES.lua
+Locales/esMX.lua
+Locales/frFR.lua
+Locales/itIT.lua
+Locales/koKR.lua
+Locales/ptBR.lua
+Locales/ruRU.lua
+Locales/zhCN.lua
+Locales/zhTW.lua
+
+# Data
+Data/Flavor.lua
+Data/Data.lua
+Data/Camelot/Tracked-Abilities-Camelot.lua
+Data/Camelot/Peer-Pressure-Abilities-Camelot.lua
+Data/Camelot/Game-IDs-Camelot.lua
+Data/Default-Settings.lua
+
+# Thanks for the Buff
+Features/Core.lua
+Features/Utilities.lua
+Features/Announcements.lua
+Features/Tracked-Lookups.lua
+Features/Praise.lua
+Features/Buff-Tracking.lua
+Features/Good-News.lua
+Features/Thank-You-Button.lua
+
+# Diagnostics
+Diagnostics/Diagnostics-Core.lua
+Diagnostics/Manifests.lua
+Diagnostics/Event-Log.lua
+Diagnostics/Code-Reports.lua
+Diagnostics/Settings-Reports.lua
+Diagnostics/Validate-Data.lua
+Diagnostics/Locale-Reports.lua
+Diagnostics/Report-Runner.lua
+
+# Options
+Options/Options-Utilities.lua
+Options/Options-General.lua
+Options/Options-Stranger-Buffs.lua
+Options/Options-Teammate-Buffs.lua
+Options/Options-Send-Good-News.lua
+Options/Options-Service-Alerts.lua
+Options/Options-Thank-You-Button.lua
+Options/Options-Profiles.lua
+Diagnostics/Options-Diagnostics.lua
+Options/Options.lua
+
+# Feedback Welcome! (=
+# Thanks for the Buff on GitHub // https://github.com/Gogo1951/Thanks-for-the-Buff
+# Thanks for the Buff on Discord // https://discord.gg/eh8hKq992Q

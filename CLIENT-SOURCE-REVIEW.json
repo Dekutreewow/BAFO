@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/Gethe/wow-ui-source",
+  "branch": "forever",
+  "commit": "735496de78ebd30ce816a0637982c556987f258c",
+  "retrieved": "2026-10-15",
+  "files": {
+    "AddOnsDocumentation.lua": "8535c5ab5e2a2a4f2ad9e14a355a619d4e12fa2b975e28bda01da6eb6580db75",
+    "Blizzard_GameTooltip.toc": "78e9c31fe85e25aa4c7d70ca6a338a5097c66e2ec69f99612bd23171c1b0a897",
+    "GameTooltip.lua": "63a47e6c4bbb19d6e254ed04ee7cd27dfd60da773ee1c15b72d29aeec7cc8797",
+    "SecureTemplates.lua": "b6e91f1d54f269a8bd66312b368e6fd7706028d366eee0167161ace9004cae23",
+    "SecureTemplates.xml": "32e3bd4db8498bb0d9bd9ff93f1e1d21141cf21ef0b192d333188b326202851b",
+    "TooltipConstantsDocumentation.lua": "bb332fd85fa899b95d3a2cb7e823b867b4cace59c824dccddea70d771f995e82",
+    "TooltipDataHandler.lua": "05a86b963b518a589cfebf22dec825507a5b1f564f66eb64fd7caead919f0642",
+    "TooltipDataRules.lua": "c87fbe81c668ce0d2d0fd80887f7124ba6e499abfab76d72aaf84354483138f3",
+    "TooltipInfoDocumentation.lua": "0c2184a4ba787a5fbd37646e0f297a6e79a3ac5f60ccbcd07dabcc8048e89718",
+    "TooltipInfoSharedDocumentation.lua": "08292af51fa78edbf2c2f8e1f8dc89812db3d4faa05e01528f3750b802ba3741",
+    "UI.xsd": "0ebd19fb5ba3c53029afa5158ca0d88446b68f2c0a72c755cba7356e1522ae5b",
+    "UnitAuraDocumentation.lua": "c2d022fe1355c2d4b55762e19a9930339572b423917196789496763870e248bf",
+    "UnitAuraSharedDocumentation.lua": "0b406ed169b747887588c1c04f41ac3ee651fc985db8f3609d6290011b7b962f",
+    "UnitDocumentation.lua": "e62816d9f8edc63ac3b80c5a50540a62caba77586fcc4827f684fd74e0257c1e"
+  }
+}

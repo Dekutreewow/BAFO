@@ -1,0 +1,19 @@
+BAFO 1.0.11 - Mage Party / Raid dropdowns
+
+Arcane Intellect, Dampen Magic, and Amplify Magic now each have a separate
+buff/None dropdown per target class in Party / Raid. Intellect is independent.
+Dampen and Amplify retain the existing mutual exclusion and both rows refresh
+when either is selected. Others uses the same column format but offers only
+Intellect, preserving the existing party-only restrictions on Dampen/Amplify.
+All previous Mage Self, Priest, and Druid updates and saved settings remain.
+Existing Set all classes controls and casting behavior are preserved.
+
+Install: Exit WoW and replace Interface/AddOns/BAFO with the BAFO folder
+from this ZIP. Back up the old folder first. Keep your WTF saved variables.
+
+Validation: All 107 Lua files passed Lua 5.1 syntax checks. Mocked UI/logic
+checks passed for Mage Party selections, exclusivity, persistence, casting
+selection, and Others restrictions, plus prior Mage/Priest/Druid checks.
+Forever/Camelot interface settings and spell discovery are preserved.
+Live in-game layout and casting remain untested. Earlier bundled reports
+and source hashes refer to their original builds.

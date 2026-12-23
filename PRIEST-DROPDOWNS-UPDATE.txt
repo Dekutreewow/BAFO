@@ -1,0 +1,25 @@
+BAFO 1.0.9 - Priest dropdowns
+
+Power Word: Fortitude, Divine Spirit, and Shadow Protection now each have
+a separate selection in Self, Party / Raid, and Others. Each dropdown
+selects its buff or None. Party / Raid and Others have three labeled
+columns per target class. Their closed selections display an icon and On,
+or None; open the dropdown to see the full spell name.
+
+All three Priest buffs can be enabled independently. Inner Fire, existing
+saved settings, Set all classes buttons, defaults, unknown-spell tooltips,
+and casting behavior are preserved. The Mage Self changes from 1.0.8
+are included. No saved-variable reset is needed.
+
+Install: Exit WoW, back up your Interface/AddOns/BAFO folder, and replace
+it with the BAFO folder from this ZIP. Keep your WTF saved variables.
+
+Validation: All 107 Lua files compile with Lua 5.1. Mocked tests passed
+for Priest Self and all 54 Party / Raid and Others class dropdowns,
+independent selections, defaults, persistence, target-class isolation,
+and casting selection. Previous Mage regression checks also passed.
+The original Forever/Camelot interface manifests and spell discovery
+remain unchanged apart from the addon version number.
+Live in-game layout and casting have not been tested. Check all three
+pages and reload the UI to confirm the retained selections on your client.
+Earlier bundled reports and hashes describe their original builds.

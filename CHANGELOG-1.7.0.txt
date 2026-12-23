@@ -1,0 +1,72 @@
+Buff Around and Find Out 1.7.0 • WoW Forever 16001
+
+Start with /bafo displays. Both new panels are off by default. Neither can
+cast a spell. The existing key or macro checks current conditions on press.
+
+Group buffs
+  Turn on Party / Raid in Buff Helper, then enable Group buffs. It follows
+  the assignments for your class, including Self when enabled. Shaman is
+  self-only. This is a monitor for your assigned buffs, not every raid aura.
+  Each row represents a buff or a reason a player cannot be evaluated.
+  Blue means missing, amber means expiring, green means covered. Times are
+  shown when readable. A plus marks someone who recently buffed you.
+  Sort by need, time or roster. Scroll to see more than ten rows. The minus
+  button collapses to the reminder strip. Right-click the strip to expand or
+  use /bafo expand. The monitor hides when solo.
+
+Next Buff
+  Shows the current selection, key and readable level, class or blocker.
+  The same selector powers the key. Recent buffers come first, then favorites,
+  then normal priority. Target, range and cooldown changes after a refresh
+  may change the result. Stronger buffs can be identified after the game
+  reports a failed cast. The client can hide resource, duration or aura data.
+  Both panels pause during combat. Active panels refresh every 1.5 seconds.
+
+Display tools
+  Shift-drag a panel. /bafo move shows all three displays for positioning,
+  even when locked or click-through. Repeat to finish. Click-through prevents
+  mouse controls, including scrolling. Live displays also has a reset button,
+  idle dimming, Buff and Thunder sounds, and a retry button for display errors.
+  Alt-click the minimap button for shortcuts. The older clicks still work.
+  Under Caster tooltips, turn on Detailed tooltips for class, remaining time,
+  duration and relationship when available. Compact mode is the default.
+
+People and situations
+  /bafo people toggles a targeted player on the character's favorite or
+  exclusion list. Exclusions block automatic social actions. Save up to
+  three short plain-text phrases. Rotation chooses another phrase after a
+  successful send request. The spell link is appended automatically.
+  /bafo situations assigns existing profiles to PvP, town (resting outside
+  instances), raid, party or solo, in that order. The base profile is the
+  one active when auto profiles are enabled. Select a profile manually to
+  pause routing. Turn off Manual override to resume. Changes wait for combat
+  to end. Quiet rules suppress automatic social reactions independently of
+  profile routing. Manual thanks and local print alerts remain available.
+
+Statistics and sharing
+  /bafo stats starts with collection off. The session resets at reload.
+  Character and account totals persist in BAFOData. Unique counts keep up
+  to 1,000 recipient IDs per scope. Returns match the latest incoming buff
+  from that player within two minutes. Thanks counts local dispatches, not
+  server confirmations. Each reset needs a second click on that scope.
+  /bafo sharing exports portable settings. Copy with Ctrl+C. Paste with
+  Ctrl+V and import to a separate inactive profile. Select it under Profiles.
+  Codes contain helper assignments, current character spec choices, display
+  settings, watched buffs and alert preferences. They exclude personal lists,
+  macros, custom messages, saved requests, routing, statistics and history.
+  Review automatic communication settings before using a shared profile.
+  /bafo status lists related loaded addons, tooltip hooks and display errors.
+  A detected addon does not by itself indicate a conflict.
+
+Reliability
+  Rechecks restricted aura state, guards nameplate text and cast identifiers,
+  preserves stronger-buff retry reasons, repairs common malformed settings,
+  bounds statistics and isolates optional panel failures from casting.
+  New panel headings and common status labels support German, French and
+  Spanish with English fallback. Some control text and reasons remain English.
+
+Live checks
+  Test solo, grouped and entering combat. Compare Next Buff against your key,
+  scroll the monitor, verify your chosen positions after reload, and compare
+  tooltip lines with and without ElvUI. Test profile export and import on a
+  spare profile. Offline tests cannot reproduce client restrictions or FPS.

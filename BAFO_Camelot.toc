@@ -1,0 +1,124 @@
+## Interface: 16001
+## Title: Buff Around and Find Out (BAFO)
+## Notes: New buff, who dis? + Thanks for the Buff + WellMet; Camelot integration.
+## Author: Original authors: tek / Tek Hudson, Gogo1951 and contributors; NewBuffWhoDis project: DairyManilow (see notices)
+## Version: 11.5.0-rc4
+## X-Flavor: Camelot
+## X-WellMet-Version: 1.2.2
+## X-TFTB-Version: 2026.10.08.A
+## SavedVariables: WellMetDB, TFTBDB, BAFOOptionsScale, BAFOBlackSkin, BAFOData, BAFOBackup
+## OptionalDeps: ElvUI, LibDataBroker-1.1
+## IconTexture: Interface\AddOns\BAFO\Media\BAFO-Icon
+## X-License: Mixed; see THIRD-PARTY-NOTICES.txt
+
+Bootstrap.lua
+Theme.lua
+Navigation.lua
+OptionsWindow.lua
+Modules/WellMet/Data/Classes.lua
+Modules/WellMet/WellMet.lua
+Modules/WellMet/Core/DB.lua
+Modules/WellMet/Core/Spells.lua
+Modules/WellMet/Core/Discovery.lua
+Modules/WellMet/Core/Select.lua
+Modules/WellMet/Core/Requests.lua
+Modules/WellMet/Core/BuffBack.lua
+Modules/WellMet/Core/Cast.lua
+Modules/WellMet/Core/Macro.lua
+Modules/WellMet/Core/Debug.lua
+Modules/WellMet/UI/Options.lua
+Modules/WellMet/UI/Minimap.lua
+Modules/WellMet/UI/Strip.lua
+Modules/TFTB/Includes/Libraries/LibStub/LibStub.lua
+Modules/TFTB/Includes/Libraries/CallbackHandler-1.0/CallbackHandler-1.0.lua
+Modules/TFTB/Includes/Libraries/AceLocale-3.0/AceLocale-3.0.lua
+Modules/TFTB/Includes/Libraries/AceDB-3.0/AceDB-3.0.lua
+Modules/TFTB/Includes/Libraries/AceGUI-3.0/AceGUI-3.0.xml
+Modules/TFTB/Includes/Libraries/AceConfig-3.0/AceConfigRegistry-3.0/AceConfigRegistry-3.0.lua
+Modules/TFTB/Includes/Libraries/AceConfig-3.0/AceConfigCmd-3.0/AceConfigCmd-3.0.lua
+Modules/TFTB/Includes/Libraries/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
+Modules/TFTB/Includes/Libraries/AceConfig-3.0/AceConfig-3.0.lua
+Modules/TFTB/Includes/Libraries/AceDBOptions-3.0/AceDBOptions-3.0.lua
+Modules/TFTB/Locales/enUS.lua
+Modules/TFTB/Locales/deDE.lua
+Modules/TFTB/Locales/esES.lua
+Modules/TFTB/Locales/esMX.lua
+Modules/TFTB/Locales/frFR.lua
+Modules/TFTB/Locales/itIT.lua
+Modules/TFTB/Locales/koKR.lua
+Modules/TFTB/Locales/ptBR.lua
+Modules/TFTB/Locales/ruRU.lua
+Modules/TFTB/Locales/zhCN.lua
+Modules/TFTB/Locales/zhTW.lua
+Modules/TFTB/Data/Flavor.lua
+Modules/TFTB/Data/Data.lua
+Modules/TFTB/Data/Camelot/Tracked-Abilities-Camelot.lua
+Modules/TFTB/Data/Camelot/Peer-Pressure-Abilities-Camelot.lua
+Modules/TFTB/Data/Camelot/Game-IDs-Camelot.lua
+Modules/TFTB/Data/Default-Settings.lua
+Modules/TFTB/Features/Core.lua
+Modules/TFTB/Features/Utilities.lua
+Modules/TFTB/Features/Announcements.lua
+Modules/TFTB/Features/Tracked-Lookups.lua
+Modules/TFTB/Features/Praise.lua
+Modules/TFTB/Features/Buff-Tracking.lua
+Modules/TFTB/Features/Good-News.lua
+Modules/TFTB/Features/Thank-You-Button.lua
+Modules/TFTB/Diagnostics/Diagnostics-Core.lua
+Modules/TFTB/Diagnostics/Manifests.lua
+Modules/TFTB/Diagnostics/Event-Log.lua
+Modules/TFTB/Diagnostics/Code-Reports.lua
+Modules/TFTB/Diagnostics/Settings-Reports.lua
+Modules/TFTB/Diagnostics/Validate-Data.lua
+Modules/TFTB/Diagnostics/Locale-Reports.lua
+Modules/TFTB/Diagnostics/Report-Runner.lua
+Modules/TFTB/Options/Options-Utilities.lua
+Modules/TFTB/Options/Options-General.lua
+Modules/TFTB/Options/Options-Stranger-Buffs.lua
+Modules/TFTB/Options/Options-Teammate-Buffs.lua
+Modules/TFTB/Options/Options-Send-Good-News.lua
+Modules/TFTB/Options/Options-Service-Alerts.lua
+Modules/TFTB/Options/Options-Thank-You-Button.lua
+Modules/TFTB/Options/Options-Profiles.lua
+Modules/TFTB/Diagnostics/Options-Diagnostics.lua
+Modules/TFTB/Options/Options.lua
+Modules/NewBuffWhoDis/NewBuffWhoDis.lua
+Suite.lua
+Runtime.lua
+Sharing.lua
+Displays.lua
+Dashboard.lua
+Extras.lua
+Grid.lua
+Policy.lua
+Visuals.lua
+Tools.lua
+Health.lua
+Templates.lua
+Team.lua
+Designer.lua
+Notices.lua
+Assistant.lua
+Blessings.lua
+Monitor.lua
+Settings.lua
+Briefing.lua
+Floating.lua
+Duties.lua
+Studio.lua
+Tracker.lua
+Manager.lua
+ReadyCheck.lua
+Insights.lua
+Workshop.lua
+Practice.lua
+Seven.lua
+Reminders8.lua
+Supplies.lua
+Planning.lua
+Experience.lua
+Companion.lua
+Eleven.lua
+SelfSetup.lua
+Commands.lua
+

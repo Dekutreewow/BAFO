@@ -1,0 +1,25 @@
+BAFO 8.0.0   |   Forever 16001
+
+Run /reload and /bafo home. See GUIDE-8.0.0.md for settings, class setup,
+mouse shortcuts, alert behavior, privacy, imports and rollback.
+
+7.0.1   Readiness excludes unknowns. Low charges and timed warnings have
+        separate states. Raid plans match GUIDs. Guarded import validation.
+7.1     Dark panels, gold accents, compact header, portrait, progress rules,
+        dashboard warnings list and updated visual settings.
+7.2     Profiles group, navigation history, optional last page, searchable
+        controls and a Settings hub with live style preview.
+7.3     Staged reminders, snooze, temporary dismissal and situational rules.
+7.4     Consumable, applied and received timers, drag order, colors and stacks.
+7.5     Item minimums, inventory updates, shopping list and merchant reminders.
+7.6     Preview grid, row, column and drag edits, role choices and skip reasons.
+7.7     Optional reply pools, audience and spell rules, DND and cooldowns.
+7.8     Observed gaps, weapon uptime, performance meters and sanitized reports.
+7.9     Regression coverage for profiles, raid scans, chat routing, navigation,
+        long sessions and multiple resolution, scale and font combinations.
+8.0     Updated setup, release guide, class notes and distribution.
+
+No automatic purchases or casting. New party replies and custom messages
+are disabled by default. Review your existing social preferences.
+The test harness simulates the client. Live rendering, hardware input,
+other addons, transactions and multiplayer behavior require in-game checks.

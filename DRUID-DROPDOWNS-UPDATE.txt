@@ -1,0 +1,21 @@
+BAFO 1.0.10 - Druid dropdowns
+
+Mark of the Wild and Thorns each have a separate buff/None dropdown in
+Self, Party / Raid, and Others. The group and stranger pages have one
+column per buff for each target class. Both buffs can be enabled together.
+Existing saved selections, defaults, Set all classes buttons, unknown
+spell tooltips, and casting logic are preserved. Gift of the Wild still
+counts as Mark of the Wild. Mage and Priest dropdown updates are included.
+No settings reset or migration is required.
+
+INSTALL: Exit WoW, back up Interface/AddOns/BAFO, and replace it with the
+BAFO folder from this ZIP. Keep your WTF saved variables.
+
+CHECKS: All 107 Lua files passed Lua 5.1 syntax checks. Mocked Druid Self
+and all 36 group/stranger dropdowns built successfully. Checks passed for
+defaults, independent selections, enabling both buffs, persistence, casting
+selection, and class isolation. Mage and Priest regression checks passed.
+The original Forever/Camelot interface settings and spell discovery are
+retained. Live in-game layout and casting remain untested. Open each
+page, change selections, reload the UI, and try the buff helper key.
+Earlier bundled validation reports and hashes describe earlier builds.

@@ -1,0 +1,50 @@
+Buff Around and Find Out (BAFO) - original code and asset credits
+
+BAFO product icon: the BAFO project owner confirmed on 2026-10-19 that they created and own this artwork. Included with owner authorization; copyright is retained by its creator. No separate artwork reuse license is granted here. Component code licenses do not apply to this artwork.
+
+WellMet 1.2.2: tek / Tek Hudson, copyright 2026, MIT.
+Full original notice retained under Modules/WellMet/LICENSE and Licenses/WellMet-MIT.txt.
+https://github.com/tekHudson/WellMet
+Its minimap source credits IM Fell English SC (SIL OFL) for the icon lettering.
+The original raster icon and that attribution are retained; no font is bundled.
+
+Thanks for the Buff 2026.10.08.A: Gogo1951; upstream MIT notice copyright
+2024-present Gogo1951 is included in Licenses/TFTB-MIT.txt.
+Retrieved from https://raw.githubusercontent.com/Gogo1951/Thanks-for-the-Buff/main/LICENSE
+on 2026-10-15 (current upstream notice, not a claim of a release-matched license file).
+Original README credits Runew0lf's Thanks For The Buff and vbezhenar's Thank For Buff.
+All supplied documentation and source credits are retained.
+
+Embedded Ace3 components and CallbackHandler: Ace3 Development Team.
+Full upstream notice included in Licenses/Ace3.txt, retrieved 2026-10-15 from
+https://raw.githubusercontent.com/WoWUIDev/Ace3/master/LICENSE.txt
+LibStub: supplied LibStub.toc declares Public Domain; retained with its source.
+Libraries are bundled as part of the addon, not distributed as a standalone library.
+
+New buff, who dis? (NewBuffWhoDis) 1.0.0 — DairyManilow
+Copyright (c) 2026 DairyManilow. Licensed under MIT.
+https://www.curseforge.com/wow/addons/new-buff-who-dis
+Full license: Licenses/NewBuffWhoDis-MIT.txt and Modules/NewBuffWhoDis/LICENSE.txt.
+
+On 2026-10-19 the project owner identified themselves as DairyManilow and
+explicitly requested addition of the MIT license to their NewBuffWhoDis files.
+That owner-authorized license is included here. This does not claim that the
+public CurseForge license setting has already been changed.
+
+BAFO contains modified NewBuffWhoDis source. Caster identification, aura-instance
+caching, class-colored caster tooltip lines and diagnostic commands originate
+in NewBuffWhoDis. BAFO adds namespace isolation, branding, explicit aura-context
+lookup, GameTooltip setter and ElvUI hooks, duplicate-line suppression and
+additional diagnostics. Live ElvUI behavior still requires in-game verification.
+No endorsement by other upstream projects is claimed.
+
+BAFO integration additions are offered under MIT terms (the permission and warranty
+terms in Licenses/WellMet-MIT.txt), copyright 2026 BAFO integration contributors.
+This does not relicense any original component or imply upstream endorsement.
+
+The existing BAFO integration MIT statement above is retained from the supplied
+archive, not independently verified as a grant by every contributor. It applies
+only to rights its grantors control, not underlying third-party code or assets.
+
+
+

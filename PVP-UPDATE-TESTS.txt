@@ -1,0 +1,7 @@
+PASS: Lua 5.1 syntax, 107 files
+PASS: default migration, saved false, all unit tokens, PvP/FFA, secret/error, disabled bypass
+PASS: discovery self, party, raid, current target, nearby nameplates; enabled and disabled
+PASS: selection all tiers, chat requests and buff-back priority; disabled legacy selection
+PASS: final live flag change blocks macro targeting and direct casting; off preserves both; unflagged casts; debounce disarms
+
+Not tested in the live WoW client.

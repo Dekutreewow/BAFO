@@ -1,0 +1,40 @@
+BAFO 1.0.38 targeted offline checks (December 16, 2026)
+Lua 5.3.6 syntax: all 108 Lua files compiled; 71 TOC entries and 23 nested XML references verified; root bindings XML parsed.
+TOC load order unchanged; 70 asset/library/license files byte-identical.
+Mock run on baseline:
+PASS: saved false settings and blessing choice survive
+PASS: per-spec choice copied
+Settings objects at login: 756
+Mock run on updated:
+PASS: saved false settings and blessing choice survive
+PASS: per-spec choice copied
+Settings objects at login: 0
+PASS: WellMet options register without creating controls
+PASS: all nine pages and core panels build on demand
+PASS: revisiting pages reuses frames
+PASS: 200 percent scales to fit 1080px screen
+PASS: invalid scale clamped to 75 percent
+PASS: nil dead flag does not remove valid units and strip omits rejection rows
+PASS: strip excludes disabled self section
+PASS: malformed saved settings recover without reset of valid profiles
+PASS: alternate aura matches, own-source and time preserved
+PASS: secret aura safely yields unknown
+PASS: secret cast range yields unknown
+PASS: protected distance fallback safely returns unknown
+PASS: readable group distance unchanged
+PASS: debug-off cast post-click skips probes and disarms
+PASS: diagnostic failure cannot prevent disarm
+PASS: one reminder timer starts
+PASS: combat stops reminder polling
+PASS: combat exit restarts one timer
+PASS: disabled reminder does not reschedule
+PASS: caster tooltip identifies readable aura
+|cff55dd88BAFO|r: Scanned active buffs and debuffs.
+PASS: incomplete scans preserve verified same-instance caster
+PASS: combat-hidden updates do not purge cached caster
+PASS: complete post-combat scan evicts expired aura
+PASS: cooldown entries active
+PASS: expired cooldown removed without global sweep
+PASS: new cooldown keeps other active entries
+All targeted regression checks passed.
+No live WoW client, actual Windows install, Lua 5.1 compiler, or latest Forever source checkout was available; Git remote verification failed with a certificate error. Existing source-review JSON is historical.

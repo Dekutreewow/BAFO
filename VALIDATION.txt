@@ -1,0 +1,20 @@
+PASS: Lua 5.1 syntax compiled for all 107 Lua files, including libraries and inactive sources
+PASS: Both manifests, all 70 entries, nested XML references and root bindings resolve
+PASS: Every original Camelot load list is retained exactly and in order
+PASS: All original non-Lua files and every bundled library remain byte-identical
+PASS: All original application chunks execute in manifest order under a minimal mocked WoW environment with real AceLocale/AceDB
+PASS: Namespaces isolated; TFTB locale identity, Camelot flavor and original module versions preserved
+PASS: WellMet ADDON_LOADED name routing, existing settings/false values/default merge, command registration and selection cooldown memory
+PASS: TFTB real AceDB initialization retains imported profile; UI and feature setup excluded from mock test
+PASS: NewBuffWhoDis live caster display, cached source loss, ambiguous duplicate suppression and expired-aura eviction
+PASS: Custom aura tooltip self-caster display, exact-instance selection, cached source loss, and rejection of other units/missing context/unknown instances
+PASS: ElvUI direct aura-bar and unit-frame setters work without a data callback; duplicate lines, non-player units and forbidden tooltips are rejected
+PASS: ElvUI module bridge installs four hooks after late initialization, handles aura-bar and oUF calls, rejects other units, and reports installed/called hooks
+PASS: BAFO status and command forwarding plus original slash aliases
+PASS: All WellMet chunks return safely on an unsupported class
+PASS: One shared BAFO settings root is reused; TFTB pages attach as children, WellMet registration targets that same root, and /bafo opens it
+
+These are offline syntax, structure and mocked behavior checks, not a game-client or ElvUI certification.
+
+PASS: PowerShell migration tested with synthetic original settings; merged content preserved, originals untouched, existing BAFO.lua refused.
+SOURCE REVIEW: Gethe/wow-ui-source forever at 735496de78ebd30ce816a0637982c556987f258c; see INTEGRATION-REPORT.md.

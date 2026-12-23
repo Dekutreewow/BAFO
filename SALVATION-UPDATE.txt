@@ -1,0 +1,36 @@
+BAFO 1.0.7 - Independent Salvation (spell ID 1038)
+
+INSTALL
+Exit WoW. Replace the existing Interface/AddOns/BAFO folder with the BAFO
+folder in this ZIP. Keep your WTF/SavedVariables files; do not reset settings.
+
+BEHAVIOR
+Paladin Party/Raid and Others class tables now have a fourth Salvation column,
+shown as Always for all nine classes. Salvation is also checked for Self.
+It is independent of the three existing primary/fallback choices and is not
+an editable assignment. Existing assignment tables and other settings remain
+saved. A legacy Salvation assignment is handled by the independent check.
+Enabled sections, search radius, discovery, learned-spell checks, !none requests,
+range checks, cooldowns, cast failure handling and recent-cast suppression apply.
+Others remains off unless enabled. Salvation is skipped while already present,
+even near expiration and regardless of caster. No early refresh is performed.
+Spell 1038 supplies the runtime spell name; legacy Blessing/Greater Blessing
+of Salvation aura names are also recognized.
+
+VALIDATION
+All bundled Lua files compiled in a headless Lua runtime.
+Mocked selection checks passed for all 9 classes in self/group/others,
+independence from existing blessings, already-present Salvation from any caster,
+unlearned spell, false/unknown range, disabled section, !none, explicit requests,
+skipped primary and recent-cast suppression. Spell ID resolution, aura presence,
+restricted aura reads and combat press protection also passed.
+Existing source review/validation files describe the original 1.0.6 package;
+SOURCE-HASHES.json retains its original-source provenance, not release hashes.
+
+IN-GAME CHECKS STILL REQUIRED
+This environment cannot run WoW Forever. Verify the fourth column layout,
+spell 1038's actual castability and coexistence with other blessings on this
+server, aura names, secure key/macro behavior, range/line of sight, and combat
+transitions. Test self, party/raid and an enabled Others section, then press
+again while Salvation is present to confirm it is skipped. Casting still
+requires the existing key/button interaction; there is no unattended casting.

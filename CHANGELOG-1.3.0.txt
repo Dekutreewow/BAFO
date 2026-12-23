@@ -1,0 +1,51 @@
+BAFO 1.3.0 • Forever 16001
+
+Open /bafo for the dashboard. Search filters navigation by page title or
+common settings keywords. Press Enter to open the first result. Escape clears it.
+
+Reminders
+  Use /bafo reminders. Choose classic or spell icons, expanded labels,
+  spacing, size, opacity, layout, position lock and Glow, Pulse or Static.
+  Shift-drag when unlocked. Preview uses samples and ends on leaving the page.
+  The number counts actionable people once each. Hover for individual spells.
+  Blue means missing. Amber means only refreshes are due. Green checks mean
+  assigned buffs are covered. ! means unavailable, ? means aura access is
+  restricted, and a dash means no assignment. Turn off "Only when actionable"
+  to see all states. A mixed group can have both ready and blocked players.
+  The strip batches events and checks range and expiration every three seconds.
+  It never casts a spell. Use your existing binding or macro.
+
+Automatic thanks
+  /bafo mute 15, 30 or 60 pauses automatic praise for that many minutes.
+  /bafo mute 0 resumes. Manual buttons, local alerts, Good News and emotes
+  for buffs you cast have their own controls.
+  Optional rules limit thanks by relationship or to once per player until
+  reload. The first recognized category wins. Friends use the game friend list.
+  Strict mode requires a live unit for automatic emotes. Combining groups up
+  to three spell links per sender and panel over at least two seconds.
+  Long whispers fall back to one link. Preview prints only to your own chat.
+
+Caster and history
+  Choose class icons and a caster prefix. Lookups retain aura filters.
+  /bafo history opts into a local log via Record history. The log holds the
+  latest 50 readable incoming buffs from other players. Reloading, switching
+  profiles or disabling recording clears it. Thanks records a local send
+  attempt, not server delivery. Returned matches successful helper casts to
+  the latest recent buff from the same readable GUID within two minutes.
+  Combat, restricted data, recasts and manual casts can leave gaps.
+
+Profiles and checks
+  The existing Profiles menu now includes helper, reminder, caster, social
+  and appearance settings. Existing profiles without helper data start from
+  your legacy WellMet settings. The original profile remains a fallback.
+  Use Reset sections for individual resets. Game keybindings stay separate.
+  /bafo status includes profile, mute state, key, reminder and caster details.
+  Enable counters on Overview for evaluation and cache reuse totals.
+  /nbwd scan reports incomplete or deferred scans.
+
+In-game checks after /reload
+  Preview each state, resize the panel and test both orientations.
+  Check range, combat transitions and blocked players with a group.
+  Compare player aura tooltips with and without ElvUI where available.
+  Switch between two profiles, then reload to check persistence.
+  Verify local whisper preview before opting into any outgoing messages.

@@ -1,0 +1,238 @@
+-- BAFO: isolate original module namespace; original source follows.
+local BAFOAddon, BAFORoot = ...
+(function(...)
+--[[ WellMet — spell / aura / range / distance probes.
+
+The only module that asks the client "does X have the buff?", "is X in range?",
+"how far is X?". Core/Select.lua is handed these as a `probe` table so the
+selection logic stays pure and testable.
+
+Forever notes:
+  * Spells are resolved by NAME (ids differ from Classic and from rank to rank).
+  * Aura reads are unreadable under addon restrictions (combat): a missing aura
+    then means "unknown", never "missing".
+  * UnitDistanceSquared only works for group members; for strangers the best we
+    can do is CheckInteractDistance brackets (about 10 and 28 yards).
+]]
+
+local ADDON, ns = ...
+if not ns.supported then return end      -- this class has no buffs: WellMet does nothing
+local WM = ns.WM
+
+----------------------------------------------------------------------
+-- Spell resolution
+----------------------------------------------------------------------
+
+-- The spell id for a buff's NAME (the rank the player has), or nil.
+function ns.SpellId(buff)
+	local info = C_Spell.GetSpellInfo(buff.spellID or buff.name)
+	if info and buff.spellID and info.name then buff.name = info.name end
+	return info and info.spellID or nil
+end
+
+-- The spell's icon for the settings UI: the client's own when it can describe the spell, else the icon
+-- stored in Data/Classes.lua (the client can't describe a spell the player hasn't learned).
+function ns.SpellIcon(buff)
+	local info = C_Spell.GetSpellInfo(buff.spellID or buff.name)
+	return info and info.iconID or buff.icon
+end
+
+function ns.IsKnown(buff)
+	local id = ns.SpellId(buff)
+	return id ~= nil and C_SpellBook.IsSpellKnown(id) and true or false
+end
+
+-- Re-resolve ids for the caster's buffs (login, and when spells change).
+function WM:InitSpells()
+	for _, key in ipairs(WM.caster.all) do
+		local buff = WM.caster.buffs[key]
+		buff.id = ns.SpellId(buff)
+		buff.known = buff.id ~= nil and C_SpellBook.IsSpellKnown(buff.id) and true or false
+		WM:Log("spell", buff.name, "id=" .. ns.SafeStr(buff.id), "known=" .. ns.SafeStr(buff.known))
+	end
+end
+
+----------------------------------------------------------------------
+-- Aura / range / distance
+----------------------------------------------------------------------
+
+-- Can we read other units' auras right now? (false in combat, encounters, ...)
+function ns.AurasReadable()
+	return not C_Secrets.ShouldAurasBeSecret()
+end
+
+-- Does `unit` LACK the buff? true = lacks it, false = has it (or an alternate),
+-- nil = can't tell (auras unreadable right now).
+local function lacksMainHandImbue(buff)
+	if not GetInventoryItemID("player", INVSLOT_MAINHAND) then return nil end
+	if not (C_Item and C_Item.GetWeaponEnchantInfo and Enum.WeaponSlot and Enum.ItemEnchantType) then return nil end
+	local enchants = C_Item.GetWeaponEnchantInfo(Enum.WeaponSlot.MainHand)
+	if issecretvalue(enchants) or not enchants or issecrettable(enchants) then return nil end
+	for _, enchant in ipairs(enchants) do
+		if issecrettable(enchant) or issecretvalue(enchant.enchantType) or issecretvalue(enchant.hasEnchant) then return nil end
+		if enchant.hasEnchant and enchant.enchantType == Enum.ItemEnchantType.Imbue then
+			local id = enchant.enchantID
+			if issecretvalue(id) then return nil end
+			return not buff.imbueIDs[id]
+		end
+	end
+	return true
+end
+
+-- Share readable observations within one frame. Never reuse a restricted value.
+local cache,frameTime={},nil
+function ns.ClearAuraCache() wipe(cache) frameTime=nil end
+local function readAura(unit,name,filter)
+    if InCombatLockdown() or C_Secrets.ShouldAurasBeSecret() then
+        return C_UnitAuras.GetAuraDataBySpellName(unit,name,filter)
+    end
+    local now=GetTime()
+    if frameTime~=now then wipe(cache) frameTime=now end
+    local key=unit.."|"..filter.."|"..name
+    if cache[key]~=nil then return cache[key] or nil end
+    local a=C_UnitAuras.GetAuraDataBySpellName(unit,name,filter)
+    if not issecretvalue(a) and (not a or not issecrettable(a)) then cache[key]=a or false end
+    return a
+end
+function ns.Lacks(unit, buff)
+	if buff.imbueIDs then return lacksMainHandImbue(buff) end
+	local alts = buff.alt
+	for i = 0, alts and #alts or 0 do
+		local name = i == 0 and buff.name or alts[i]
+		local aura = readAura(unit,name,buff.playerAuraOnly and "HELPFUL|PLAYER" or "HELPFUL")
+		if issecretvalue(aura) then return nil end
+		if aura then
+			if issecrettable(aura) then return nil end
+			return false
+		end
+	end
+	if C_Secrets.ShouldAurasBeSecret() then return nil end
+	return true
+end
+
+-- What is on `unit` for this buff (the buff itself or any `alt`, e.g. the Greater version)?
+--   "mine"   one of them was cast by you        (aura.sourceUnit is you; Blizzard's own AuraUtil asks the same)
+--   "other"  there, but cast by someone else (or the caster isn't known)
+--   "absent" not there
+--   nil      can't tell right now (auras hidden)
+function ns.AuraState(unit, buff)
+	local alts = buff.alt
+	local found
+	for i = 0, alts and #alts or 0 do
+		local name = i == 0 and buff.name or alts[i]
+		local aura = readAura(unit,name,buff.playerAuraOnly and "HELPFUL|PLAYER" or "HELPFUL")
+		if issecretvalue(aura) then return nil end
+		if aura then
+			if issecrettable(aura) then return nil end
+			local source = aura.sourceUnit
+			if issecretvalue(source) then return nil end
+			if source ~= nil then
+                local own = UnitIsUnit("player", source)
+                if issecretvalue(own) then return nil end
+                if own then return "mine" end
+            end
+			found = "other"
+		end
+	end
+	if found then return found end
+	if C_Secrets.ShouldAurasBeSecret() then return nil end
+	return "absent"
+end
+
+-- How long is left on this buff on `unit` (the buff itself or any `alt`)? For the debug report: finds out whether the
+-- game gives other players' aura times at all. Returns nil when the buff is not on them, else
+-- { name, source = "mine" | "other" | "unknown", duration, left } where duration / left are numbers, "none" (the aura has
+-- no end), "hidden" (a secret value) or "not given" (the field is missing).
+function ns.AuraTimes(unit, buff)
+	local alts = buff.alt
+	for i = 0, alts and #alts or 0 do
+		local name = i == 0 and buff.name or alts[i]
+		local aura = readAura(unit,name,buff.playerAuraOnly and "HELPFUL|PLAYER" or "HELPFUL")
+		if issecretvalue(aura) then return nil end
+		if aura then
+			if issecrettable(aura) then return { name = name, source = "unknown", duration = "hidden", left = "hidden" } end
+			local source = aura.sourceUnit
+			local who = "other"
+			if issecretvalue(source) then who = "unknown"
+			elseif source == nil then who = "unknown"
+			else
+                local own = UnitIsUnit("player", source)
+                if issecretvalue(own) then who = "unknown" elseif own then who = "mine" end
+            end
+			local function number(v)
+				if issecretvalue(v) then return "hidden" end
+				if v == nil then return "not given" end
+				return v
+			end
+			local duration, expires = number(aura.duration), number(aura.expirationTime)
+			local left = expires
+			if type(expires) == "number" then
+				left = (expires == 0) and "none" or math.max(0, expires - GetTime())
+			end
+			local caster
+            if who~="unknown" and UnitName then
+                local v=UnitName(source)
+                if not issecretvalue(v) then caster=v end
+            end
+            return { name = name, caster=caster, source = who, duration = duration, left = left }
+		end
+	end
+	return nil
+end
+
+-- How much of this buff's time is LEFT on `unit`, as a share (0 to 1): 0.2 = the last fifth. nil when the buff is not there,
+-- has no end, or the game does not give its time.
+function ns.AuraRemaining(unit, buff)
+	local t = ns.AuraTimes(unit, buff)
+	if not t or type(t.left) ~= "number" or type(t.duration) ~= "number" or t.duration <= 0 then return nil end
+	return math.min(1, t.left / t.duration)
+end
+
+-- Seconds until `buff` can be cast (the global cooldown counts), 0 when it is ready, nil when the game hides it.
+function ns.CooldownLeft(buff)
+	local cd = C_Spell.GetSpellCooldown(buff.name)
+	if issecretvalue(cd) or not cd or issecrettable(cd) then return nil end
+	local start, duration = cd.startTime, cd.duration
+	if issecretvalue(start) or issecretvalue(duration) then return nil end
+	if not start or not duration or duration <= 0 then return 0 end
+	return math.max(0, start + duration - GetTime())
+end
+
+-- Is `unit` within cast range of the buff? true / false / nil (unknown or invalid).
+function ns.InRange(buff, unit)
+	local range = C_Spell.IsSpellInRange(buff.name, unit)
+    if issecretvalue(range) then return nil end
+    return range
+end
+
+-- Distance to a candidate in yards, or nil when unknown/far.
+--   group members: exact (UnitDistanceSquared)
+--   others:        10 or 28 yd brackets (CheckInteractDistance duel / inspect)
+function ns.Distance(cand)
+	if cand.tier == 0 then return 0 end
+	if cand.tier == 1 then
+		local distSq, checked = UnitDistanceSquared(cand.unit)
+		if not issecretvalue(checked) and not issecretvalue(distSq)
+            and checked and type(distSq) == "number" and distSq >= 0 then
+            return math.sqrt(distSq)
+        end
+	end
+	if InCombatLockdown() then return nil end
+    for index = 3, 1, -2 do
+        local ok, close = pcall(CheckInteractDistance, cand.unit, index)
+        if ok and not issecretvalue(close) and close then return index == 3 and 10 or 28 end
+    end
+	return nil
+end
+
+-- The probe handed to Select.Pick.
+ns.Probe = {
+	known    = ns.IsKnown,
+	inRange  = ns.InRange,
+	lacks    = ns.Lacks,
+	state    = ns.AuraState,
+	remaining = ns.AuraRemaining,
+	distance = ns.Distance,
+}
+
+end)(BAFOAddon, BAFORoot.WellMet)

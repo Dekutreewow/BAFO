@@ -1,0 +1,15 @@
+BAFO 1.0.30 - Stability and performance, phase one
+
+- Expired target and retry records are swept during existing selection activity.
+- Buff caster tracking registers for player aura events when supported.
+- Readable incremental aura updates avoid full aura scans; other updates fall
+  back to the original scanner.
+- Unchanged caster records are reused rather than allocated repeatedly.
+- Removed empty nameplate event subscriptions. Discovery still runs on demand.
+- /nbwd status now reports full scans and incremental updates.
+- Updated release version and startup message.
+
+No settings schema, artwork, casting behavior or buff priorities changed.
+Test in Forever: reload, buff/debuff additions and removals, tooltip attribution,
+party and raid, failed-cast retries, PvP toggle, and zoning. Use /nbwd status
+before and after changes to inspect scan counts. Live client profiling is pending.

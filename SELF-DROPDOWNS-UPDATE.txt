@@ -1,0 +1,27 @@
+BAFO 1.0.8 - Mage Self dropdowns
+
+Self > On yourself now has a separate dropdown for Arcane Intellect,
+Dampen Magic, and Amplify Magic. Each offers that buff or None.
+Existing saved selections are reused; no reset or migration is required.
+Dampen and Amplify keep their existing mutual exclusion: selecting one
+sets the other to None. Arcane Intellect remains independent.
+Unknown spells retain the existing grey label and tooltip.
+Armor, other classes, Party / Raid, Others, and casting logic are unchanged.
+The original Interface 16001, Camelot manifests, and name-based spell
+resolution are retained for the supplied WoW Forever client.
+
+INSTALL
+Exit WoW. Back up your existing Interface/AddOns/BAFO folder.
+Replace that folder with the BAFO folder from this ZIP. Avoid nesting
+BAFO inside BAFO. Keep your WTF saved variables to retain settings.
+
+VALIDATION
+All 107 Lua files compile with Lua 5.1. Mocked UI/logic checks passed for
+all four supported classes, Mage defaults, separate selections, mutual
+exclusion, persistence, casting selection, and Party setting isolation.
+No live WoW Forever client was available; in-game layout and casting
+still need a smoke test. Open Self, change each dropdown, reload the UI,
+and verify the chosen buffs using the existing buff-helper key.
+
+Only UI/Options.lua, the two root version headers, and this note changed.
+Other bundled validation reports and source hashes describe earlier builds.

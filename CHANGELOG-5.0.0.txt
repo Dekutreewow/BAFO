@@ -1,0 +1,87 @@
+BAFO 5.0.0 for World of Warcraft Forever
+Combined release for upgrading from 4.0.0
+
+Getting started
+- Open /bafo for Overview. Self, Party / Raid and Others keep their
+  existing class availability. New monitoring and analytics start off.
+  Casting still requires your keypress.
+- /bafo modules controls optional features, checks the configuration and
+  shows measured update costs when profiling is available. A soft budget
+  slows expensive periodic updates for the HUD, reminders and tracker.
+  Character-specific spec routes override situation routes when automatic
+  profiles are enabled and manual override is off.
+- /bafo practice provides fictional solo, party and raid exercises. Change
+  the scenario, click cells and use Simulate next. Practice never sends
+  messages, changes live assignments or casts spells.
+
+Stability
+- Recheck duties on connection, leadership, roster and combat changes.
+  Invalidate stale leadership offers. Resolve subgroup priority against
+  current membership. The HUD allocates spell icons as needed.
+- Repeated missing buffs are counted by player and spell over ten minutes
+  of observations. Background display updates slow when no cast is queued.
+  Invalid positions and scales fall back to safe settings.
+
+Buff Manager
+- /bafo manager requires a group buff class and an enabled Party / Raid
+  section. Filter current eligible members by class, group, role and status.
+  Green means your buff, blue another source, ~ expiring, ! blocked,
+  a dash absent and ? unknown. Hover a spell cell for caster and time.
+- Click a spell to preview a single-player override. This selects one
+  requested spell in place of normal class choices. Shift-click previews a
+  class change. Paladins set the first blessing, other group casters enable
+  the selected spell. Apply preview commits the change.
+- Right-click for remembered assignments, exclusions and forgetting.
+  Remembered choices are per character and recipient. Temporary choices
+  take precedence. A request for no buffs still wins. Clear temporary
+  removes only the temporary choices.
+
+Personal Buff Tracker and smart reminders
+- /bafo tracker works independently of the casting helper. Choose a spell,
+  turn on Track selected and Show personal buffs. Add an exact helpful
+  aura name or a client spell ID for other consumables and world buffs.
+  Built-in names use English spell names. An incorrect name can read as
+  missing. Main-hand enhancements are checked locally when readable.
+- Choose seconds, minutes or percentage remaining and an individual alert.
+  Speech needs client speech support and an installed voice. Chat is the
+  fallback if no voice is available. New alerts start off.
+- Shift-drag the personal panel, scroll through long lists and right-click
+  to open settings. Adaptive mode dims mounted reminders, hides them in
+  flight, silences AFK reminders and can reduce displays in town. The
+  personal tracker pauses during death, combat and safe mode.
+- Auto set switches between separate selections for Solo, Town, Party,
+  Raid and PvP. Configure the sets before enabling automatic switching.
+
+Readiness Center
+- /bafo center checks all spells marked Raid check in the tracker against
+  every group member. Pick the buffs appropriate for the group. This is
+  separate from assignment coverage. Unknowns do not count toward the
+  readable percentage. Remote weapon details are unavailable.
+- Choose a row for names and providers. Ready check scanning is optional
+  and local. Preview report shows the exact proposed message. Send to
+  group is a separate manual action with a 60-second freshness limit.
+  Reports include counts and spell names, without player names.
+
+Display workshop
+- /bafo workshop edits shared styling and display overrides. Choose BAFO
+  Signature, ElvUI, Blizzard Classic, Minimal, Class Color, Raid Leader or
+  Accessibility. These are BAFO presets. They do not modify other addons.
+  Controls apply where supported by the selected panel. Horizontal mode
+  is for personal buffs and reminder strips. Use /bafo layout for group
+  columns and /bafo designer for spell order. /bafo archive shares styles.
+
+Analytics
+- /bafo insights enables local character analytics separately from existing
+  statistics. Data includes readable incoming buffs, helper casts, failures,
+  player and provider rankings, daily and weekly activity and group context
+  summaries. Group savings compare estimated single casts with successful
+  group spells. They are estimates, not a record of actual mana changes.
+- Uptime and rebuff delays sample enabled personal spells while readable.
+  Combat and unobserved intervals are excluded. Per-day limits are 500
+  player entries, 30 recent failures and 20 session summaries. Choose 7 to
+  90 days of retention. Shorter retention removes older records.
+
+Live validation
+- Verify scaling, combat transitions, audio and group reconnects in game.
+  To test privately use /bafo practice, /bafo modules and /bafo health.
+  /bafo safe pauses optional displays. /bafo recovery opens upgrade recovery.

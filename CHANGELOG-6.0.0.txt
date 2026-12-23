@@ -1,0 +1,40 @@
+BAFO 6.0.0   |   World of Warcraft Forever   |   Interface 16001
+
+Upgrade from 5.0.0
+Use /reload after installation. Existing profiles, custom buffs and per-situation
+reminder books carry forward. Timers remain the default. Class suggestions are
+opt-in and can include skills learned at later levels. No new saved variables.
+
+Practice and display fixes
+/bafo practice opens a local exercise. Players and Scenario set the starting
+roster. Drill changes the buff columns. Resume starts the countdown. Click a
+name to simulate range, death and resurrection. Click a buff to edit its state.
+Shift-click to simulate a cast, or use Simulate next. The score counts casts
+at the highest available priority. Unknown cells need manual resolution.
+Restart restores the selected scenario. No actual casts or group messages.
+Fixed broken color escapes, unsupported arrows and blank roster buttons.
+
+Overview and tracker
+/bafo opens the new personal home for classes without a casting module.
+Casting classes keep their assignment buttons and gain a personal section below.
+Click a suggestion to track it for the current set. Use /bafo tracker to
+uncheck Track selected, set a warning, choose Icons or Timers or add an active
+buff. Hover tracker rows to see readable sources. Main and off hand use the
+client's temporary enchant timers. They do not identify a specific poison.
+Hunter pet suggestions require a visible pet. Exact aura names depend on the
+client language. Pick an active aura if a built-in name does not match.
+Appearance offers Compact navigation. Right-click a sidebar page to pin it.
+
+Readiness and performance
+Enable Raid check on individual effects in /bafo tracker. Use /bafo center
+and Recheck for a fresh snapshot. Forecast shows the next five minutes at scan
+time. Priority lists confirmed gaps before renewals. Consumables lists missing
+food, flask and elixir presets. Unknowns explains unreadable checks. Coverage
+counts selected effects, including any that may not apply to every class.
+Reports are local unless you preview and send them. Auto scans are opt-in.
+/bafo modules shows scan timings and reuse counts. Tracker and dashboard
+reuse same-frame reads. Combat and restricted data suspend personal checks.
+
+Validation
+Lua 5.1 compilation and simulated UI, profile, combat, roster and aura tests.
+Live client checks still needed for font fit, mouse input and combat transitions.

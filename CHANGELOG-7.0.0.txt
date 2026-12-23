@@ -1,0 +1,60 @@
+BAFO 7.0.0   |   World of Warcraft Forever   |   Interface 16001
+
+Type /reload after installation. Existing profiles stay selected. Use /bafo
+setup to create an optional inactive class profile. Review it under Profiles.
+The starter set uses learned spells and equipped hands. Review suggested
+effects for your spec, talents, level and preferred armor, form or blessing.
+
+Overview (/bafo)
+Click a heading to collapse its card or drag it onto another heading to swap.
+Customize or /bafo dash controls order, visibility and compact mode per
+character. My buffs shows up to three effects. Click to toggle tracking.
+Group casters retain Self, Party/Raid and Others. /bafo details opens the
+previous detailed overview. Right-click the WellMet minimap button for the
+quick menu. Middle-click toggles the reminder strip.
+
+Smart Weapon Tracker (/bafo weapons)
+Enable Track hand separately for each equipped weapon. Set a time warning
+and alert sound. Charge warnings use positive readable counts. Zero can
+mean that the effect has no charge limit. Permanent enchants are excluded.
+Use Inspect weapon and Name effect to save a local label for an unfamiliar
+enchant ID. Known Shaman imbues have built-in names. Supply checks use the
+item ID you enter for each hand and show low counts on Overview. They do
+not guess which consumable applied an effect. No assumed full duration.
+
+Visual Buff Library (/bafo library)
+Search by spell name or a resolvable spell ID. Select + to favorite a buff.
+Click a name to edit the warning settings below. Track results and Untrack
+results apply across filtered pages. Raid [+] includes the effect in scans.
+Auto uses known class defaults. All overrides those defaults for group
+effects. Weapons and pet checks are personal. Use /bafo tracker to add an
+exact aura name, spell ID or active buff. Localized clients may need this.
+
+Assistant and raids
+/bafo assistant adds High, Normal and Low spell priorities. A preferred
+target can override missing-first ordering. The assistant still uses known
+alternates, resource rules, recent joins and revives. Casting requires input.
+/bafo raidplan shows a snapshot. Pick raid effects in Library and click Scan.
+Read the symbols alongside the colors. Suggested owners are based on class
+and group composition. Verify learned spells and supplies before assigning.
+Reagent casts count queued group spells and greater blessings, not inventory.
+/bafo duties keeps sharing opt-in. Acknowledge publishes the most recently
+accepted primary duty using the existing duty message. Backups stay local.
+/bafo center retains forecasts and the preview-before-send workflow.
+
+Floating displays and recovery
+Use /bafo panels to split weapons from other effects, set icons or timers,
+choose a flow and adjust opacity. Click-through disables hover and scrolling.
+Combat pauses personal data. Optional combat opacity shows only a pause label.
+Edit displays saves the previous layout. Drag to align, then /bafo move to
+finish. /bafo archive manages snapshots and layout codes. /bafo sections
+transfers tracker, weapon display or strategy preferences between profiles.
+Use /bafo help7 to search topics, /bafo news for changes and /bafo modules
+for diagnostics. New page titles include German, French and Spanish entries.
+
+Validation
+Forever reference d3c9f5a26. Lua 5.1 compile and simulated regression tests
+cover nine classes, roster sizes through 40, weapon states, combat guards,
+profile recovery, button bounds, memory retention and Blizzard/ElvUI tooltip
+stubs. Live font fit, drag behavior, actual spell IDs, combat transitions,
+other addons and multiplayer messaging need in-game validation.
